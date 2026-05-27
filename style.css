@@ -167,8 +167,12 @@ ul {
 
 /* home End */
 /* about start */
-#about {
-    padding: 6rem;
+#about,
+#menu,
+#testimonials,
+#contact,
+#footer .footer-top {
+    padding: 6rem 0;
 }
 
 #about .row {
@@ -201,6 +205,7 @@ ul {
 
 /* about end */
 /* menu start */
+
 #menu {
     background-color: var(--bg-secondary);
     padding: 6rem;
@@ -235,34 +240,190 @@ ul {
 }
 
 #menu .row .col .item img {
-    width: 60px;
+    width: 65px;
     margin-left: -50px;
 }
 
-#menu .row .col .item .details{
+#menu .row .col .item .details {
     margin-left: 20px;
 }
-#menu .row .col .item .details h3{
+
+#menu .row .col .item .details h3 {
     font-size: 20px;
     margin-bottom: 15px;
 }
-#menu .row .col .item .details p{
+
+#menu .row .col .item .details p {
     font-size: 14px;
     line-height: 1.6;
 }
-#menu .row .col .item .price{
- border-left: 1px solid #eee;
- padding: 20px;
- margin: auto;
+
+#menu .row .col .item .price {
+    border-left: 1px solid #eee;
+    padding: 20px;
+    margin: auto;
 
 }
-#menu .row .col .item .price p{
-font-size: 20px ;
-font-weight: 600;
+
+#menu .row .col .item .price p {
+    font-size: 20px;
+    font-weight: 600;
 }
-
-
-
-
 
 /* menu end */
+/* testimonials start */
+#testimonials .row {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2.5rem;
+    margin-top: 6rem;
+}
+
+#testimonials .row .item {
+    background-color: var(--bg-color);
+    text-align: center;
+    padding: 25px 25px 35px;
+
+
+}
+
+#testimonials .row .item img {
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 5px solid var(--bg-secondary);
+    margin-top: -50%;
+    box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.5);
+}
+
+#testimonials .row .item h3 {
+    margin: 20px 0 10px;
+}
+
+#testimonials .row .item p {
+    line-height: 1.6;
+}
+
+/* testimonials End */
+/* contact start */
+#contact {
+    background-color: var(--bg-color);
+}
+
+#contact .row {
+    display: grid;
+    grid-template-columns: 2fr 1.4fr;
+    margin-top: 3rem;
+    gap: 1rem;
+}
+
+#contact .row .contact-content {
+    background-color: white;
+    padding: 2.5rem;
+    border-radius: 10px;
+}
+
+#contact .row .contact-content h3 {
+    font-size: 26px;
+    text-transform: uppercase;
+    font-weight: 500;
+}
+
+#contact .row .contact-content form input,
+#contact .row .contact-content form textarea {
+    display: block;
+    width: 100%;
+    margin: 15px 0;
+    padding: 15px;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+
+}
+
+#contact .row .contact-content form .btn-submit {
+    background-color: var(--light-browen);
+    width: 100%;
+    color: white;
+    padding: 20px;
+    text-transform: uppercase;
+    font-weight: 550;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.5s all ease;
+
+}
+
+#contact .row .contact-content form .btn-submit:hover {
+    background-color: var(--dark-gray);
+}
+
+#contact .map iframe {
+    width: 100%;
+    height: 100%;
+    border-radius: 10px;
+}
+
+/* contact end */
+/* footer start */
+#footer .footer-top {
+    background: url(./imgs/footer-bg.png);
+    color: #fff;
+}
+
+#footer .footer-top .row {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: 3rem;
+
+}
+
+#footer .footer-top .row .col h3 {
+    color: #fff;
+    margin-bottom: 15px;
+    font-weight: 500;
+}
+
+#footer .footer-top .row .col p {
+    width: 400px;
+    margin-bottom: 15px;
+    line-height: 1.6;
+}
+
+#footer .footer-top .row .col ul li {
+    margin: 10px 0;
+}
+
+#footer .footer-top .row .col ul li i {
+    margin-right: 10px;
+}
+
+#footer .footer-top .row .col ul li a {
+    color: #fff;
+    text-decoration: none;
+}
+
+#footer .copy-right {
+    background-color: var(--dark-gray);
+    padding: 20px 0;
+    text-align: center;
+    color: #fff;
+
+}
+
+#footer .copy-right p {
+    font-weight: 500;
+}
+
+#footer .copy-right p a {
+    color: #fff;
+    text-decoration: none;
+    transition: 0.5s all ease;
+}
+
+#footer .copy-right p a:hover {
+    color: var(--light-browen);
+}
+
+/* footer end */
